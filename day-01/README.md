@@ -1,10 +1,8 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
-
-What it printed: ...
-
-What I learned: ...
+What I built: ...A new user and a file with limited permissions.
+What it printed: The user details and the file permissions, such as -rw-------.
+What I learned: Permissions control who can read, write or run a file.
 
 ![output](output_day1.png)
 
