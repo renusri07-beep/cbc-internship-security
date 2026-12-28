@@ -1,9 +1,7 @@
-# Day 2: Networks: IP, ports, services
+Day 2: Networks: IP, ports, services
 
 What I built: ...
-
 What it printed: ...
-
 What I learned: ...
 
 ![output](output_day2.png)
