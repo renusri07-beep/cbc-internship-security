@@ -1,6 +1,10 @@
-Day 2: Networks: IP, ports, services
+Day 2: Networks: IP, ports, service
 
-What I built: ...
+What I built: A small script that checks an IP address asnd its ports.
+What it printed: The IP address, the ports checked, and the service on each.
+What I learned: An IP address identifies a device, and a port identifies a service on it.
+
+![output](output_day2.png)
 What it printed: ...
 What I learned: ...
 
