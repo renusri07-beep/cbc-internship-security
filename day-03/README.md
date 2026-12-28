@@ -1,10 +1,8 @@
-# Day 3: How the web talks: HTTP
+Day 3: How the web talks: HTTP
 
-What I built: ...
-
-What it printed: ...
-
-What I learned: ...
+What I built: A script that reads the practice app's HTTP response headers and lists the missing security headers.
+What it printed: Status 200 OK, and 5 missing security headers: Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, Referrer-Policy.
+What I learned: A response can succeed (200 OK) and still lack security headers that protect against attacks such as injected scripts and clickjacking.
 
 ![output](output_day3.png)
 
