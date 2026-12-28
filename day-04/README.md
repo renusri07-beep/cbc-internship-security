@@ -1,12 +1,11 @@
 Day 4: Passwords and Hashing
 
-What I built:Created a Python program to generate secure password hashes.
-
-What it printed: Displayed the original password and its hashed output.
-
-What I learned:Learned about password security, hashing, and how hashing protects passwords. Today also, I practiced implementing password hashing in Python and understood why passwords should not be stored as plain text.
+What I built: Created a Python password hashing program using PBKDF2 and a random salt.
+What it printed: The correct password returned True, and the wrong password returned False.
+What I learned: Learned how PBKDF2, random salt, and password verification help protect passwords. Today also, I practiced checking passwords securely without storing plain-text passwords.
 
 ![output](output_day4.png)
+
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
 
