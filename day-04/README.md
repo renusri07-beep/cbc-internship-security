@@ -1,10 +1,10 @@
-# Day 4: Passwords and hashing
+Day 4: Passwords and Hashing
 
-What I built: ...
+What I built:Created a Python program to generate secure password hashes.
 
-What it printed: ...
+What it printed: Displayed the original password and its hashed output.
 
-What I learned: ...
+What I learned:Learned about password security, hashing, and how hashing protects passwords. Today also, I practiced implementing password hashing in Python and understood why passwords should not be stored as plain text.
 
 ![output](output_day4.png)
 
